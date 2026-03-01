@@ -1,0 +1,6 @@
+C:\Users\user\Desktop\ITI\aplicaciones distribuidas\ATTENTA.CLIENT.exe
+C:\Users\user\Desktop\ITI\aplicaciones distribuidas\ATTENTA.CLIENT.dll
+C:\Users\user\Desktop\ITI\aplicaciones distribuidas\ATTENTA.CLIENT.deps.json
+C:\Users\user\Desktop\ITI\aplicaciones distribuidas\ATTENTA.CLIENT.runtimeconfig.json
+C:\Users\user\Desktop\ITI\aplicaciones distribuidas\ATTENTA.CLIENT.pdb
+C:\Users\user\Desktop\ITI\aplicaciones distribuidas\Newtonsoft.Json.dll
